@@ -25,7 +25,7 @@
 ### My tech plan...
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=bsd,plan9,cpp,c,powershell,ruby,rust&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=bsd,plan9,cpp,c,powershell,ruby,rust,typescript,javascript&theme=dark" />
   </a>
 </p>
 
