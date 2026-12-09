@@ -3,15 +3,15 @@
 </p>
 
 
-### Currently working with
-- **Go**: Backend applications, Wails desktop apps, scripts, Web, etc.
-- **Python**: Request, FastApi, aoigram, scripts, Web, etc.
-- **Bash**: Scripts, base commands, etc.
+### Currently working with▱
+- **Go**: Backend applications, Wails desktop apps, scripts, Web, cli...
+- **Python**: Request, FastApi, aoigram, scripts, Web..
+- **Bash**: Scripts, base commands...
 
 ### Interests
-  My interests: hardware,reverse-eng, learning PL and golang develope
+  My interests: hardware,reverse-eng, go..
 
-###  Find me
+###  Find me⇩
 -  **GitHub**: [StarsMage](https://github.com/StarsMage)
 -  **Codewars**: [StarsMage](https://www.codewars.com/users/StarsMage)
 
@@ -47,7 +47,7 @@
 
 ###  Development Focus
 - **Telegram Bots**: Creating TG bots.
-- **Web Applications & Websites**: Developing a web-site with fastapi/Go.
+- **Web Applications & Websites**: Developing a web-site only Go.
 - **Backend & Wails**: Creating appllication on base Golang with help Wails.
 - **Containerization**: deploy with **Docker**🐋.
 
