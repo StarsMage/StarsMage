@@ -1,12 +1,12 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=2000&pause=500&color=FFFFFF&width=500&height=90&lines=Welcome%2C+travler;01001101...+x86+%2F+x64" alt="Typing SVG" /></a>
 
-### Currently working with▱
+### Currently working with⌀
 - **Go**: Backend applications, Wails desktop apps, scripts, Web, cli...
 - **Python**: Request, FastApi, aoigram, scripts, Web..
 - **Bash**: Scripts, base commands...
 
 ### Interests
-  ▶hardware,go,reverse-enginering,asm,cybersecure◀
+  ✕ hardware,go,reverse-enginering,asm,cybersecure ✕
 
 ### Social
 -  *GitHub*: [StarsMage](https://github.com/StarsMage)
