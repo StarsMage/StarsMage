@@ -1,5 +1,6 @@
 <p align="center">
   <img src="./w.gif" alt="WELCOME" width="80%" />
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Great+Vibes+&weight=500&size=50&pause=1000&color=FFFFFF&width=435&lines=Welcome)](https://git.io/typing-svg)
 </p>
 
 
