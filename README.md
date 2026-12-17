@@ -1,7 +1,7 @@
 <p align="center">
   <img src="./w.gif" alt="WELCOME" width="80%" />
 </p>
-[[![Typing SVG](https://readme-typing-svg.demolab.com?font=Rubik+Wet+Paint&weight=500&size=50&pause=1000&color=FFFFFF&width=500&height=90&lines=Welcome)](https://git.io/typing-svg)](https://readme-typing-svg.demolab.com/demo/?font=Rubik+Wet+Paint&weight=500&size=50&color=FFFFFF&width=500&height=90&lines=Welcome)
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Rubik+Glitch&weight=500&size=50&pause=1000&color=FFFFFF&width=500&height=90&lines=Welcome" alt="Typing SVG" /></a>
 
 ### Currently working with▱
 - **Go**: Backend applications, Wails desktop apps, scripts, Web, cli...
