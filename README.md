@@ -5,35 +5,35 @@
 - **Python**: Request, FastApi, aoigram, scripts, Web..
 - **Bash**: Scripts, base commands...
 
-###Interests
+### Interests
   ▶hardware,go,reverse-enginering,asm,cybersecure◀
 
-###Social
+### Social
 -  *GitHub*: [StarsMage](https://github.com/StarsMage)
 -  *Codewars*: [StarsMage](https://www.codewars.com/users/StarsMage)
 
-###stack
+### stack
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=go,py,bash,docker,linux,fastapi,obsidian,raspberrypi,windows,flask,git,mysql&theme=dark" />
   </a>
 </p>
 
-###future
+### future
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=bsd,plan9,cpp,c,powershell,ruby,rust,typescript,javascript&theme=dark" />
   </a>
 </p>
 
-###development environment
+### development environment
 <p align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=vscodium,vim&theme=dark" />
   </a>
 </p>
 
-###favorite
+### favorite
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -42,7 +42,7 @@
 </p>
 
 
-###Focus
+### focus
 - **Telegram Bots**
 - **Web Applications & Websites**
 - **Backend & Wails**
@@ -50,7 +50,7 @@
 - **CLI tools**
 - **GUI applications**
 
-###Activity
+### activity
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=StarsMage&show_icons=true&theme=dark" alt="StarsMage stat" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=StarsMage&theme=dark" alt="StarsMage Streak" />
