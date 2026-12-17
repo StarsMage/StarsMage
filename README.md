@@ -1,5 +1,12 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=2000&pause=500&color=FFFFFF&background=FF6AE500&width=500&height=90&lines=+%28%EF%BE%89%E2%97%95%E3%83%AE%E2%97%95%29%EF%BE%89*%3A%EF%BD%A5%EF%BE%9F%E2%9C%A7+%E2%80%94+Hi;101001101110000011000010110001101100101+;x86%2Fx64%2Fx86_64;Golang" alt="Typing SVG" /></a>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/GitHub-StarsMage-ff007f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub StarsMage" />
+  <img src="https://img.shields.io/badge/Developer-Profile-1e1e2e?style=for-the-badge&logo=code&logoColor=ff007f" alt="Developer Profile" />
+  <img src="https://img.shields.io/badge/Open%20Source-Active-222222?style=for-the-badge&logo=git&logoColor=white" alt="Open Source" />
+  <img src="https://img.shields.io/badge/Status-Building-18181b?style=for-the-badge&logo=terminal&logoColor=ff007f" alt="Status Building" />
+</p>
+
 ### ⌀Currently working with⌀
 - **Go**: backend applications, wails desktop apps, scripts, web, cli...
 - **Python**: request, FastApi, aoigram, scripts, web
