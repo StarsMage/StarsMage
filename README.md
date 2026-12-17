@@ -52,7 +52,10 @@
 
 ### activity
 <p align="center">
-  <img  height="165" src="[https://github-readme-stats.vercel.app/api?username=StarsMage&show_icons=true&theme=dark](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ashutosh00710&theme=high-contrast&area=true&area_color=ff007f)" alt="StarsMage stat" />
+  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=StarsMage&theme=high-contrast&area=true&area_color=ff007f" alt="github activity graph" />
+  </a>
 </p>
+
 
 (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
