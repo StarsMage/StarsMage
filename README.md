@@ -53,6 +53,6 @@
 
 ### Me and Git...
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=StarsMage&show_icons=true&theme=buefy" alt="StarsMage stat" />
+  <img src="https://github-readme-stats.vercel.app/api?username=StarsMage&show_icons=true&theme=transparent" alt="StarsMage stat" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=StarsMage&theme=buefy" alt="StarsMage Streak" />
 </p>
