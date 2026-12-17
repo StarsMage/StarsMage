@@ -15,21 +15,21 @@
 ### stack
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=go,py,bash,docker,linux,fastapi,obsidian,raspberrypi,windows,flask,git,mysql&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=go,py,bash,docker,linux&theme=dark" />
   </a>
 </p>
 
 ### future
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=bsd,plan9,cpp,c,powershell,ruby,rust,typescript,javascript&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=cpp,c,ruby,rust&theme=dark" />
   </a>
 </p>
 
 ### development environment
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscodium,vim&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=vscodium,vim,obsidian&theme=dark" />
   </a>
 </p>
 
