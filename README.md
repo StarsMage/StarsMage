@@ -1,16 +1,16 @@
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=2000&pause=500&color=FFFFFF&width=500&height=90&lines=Welcome%2C+travler;01001101...+x86+%2F+x64" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=30&duration=2000&pause=500&color=FFFFFF&background=FF6AE500&width=500&height=90&lines=+%28%EF%BE%89%E2%97%95%E3%83%AE%E2%97%95%29%EF%BE%89*%3A%EF%BD%A5%EF%BE%9F%E2%9C%A7+%E2%80%94+Hi;101001101110000011000010110001101100101+;x86%2Fx64%2Fx86_64;Golang" alt="Typing SVG" /></a>
 
-### Currently working with⌀
-- **Go**: Backend applications, Wails desktop apps, scripts, Web, cli...
-- **Python**: Request, FastApi, aoigram, scripts, Web..
-- **Bash**: Scripts, base commands...
+### ⌀Currently working with⌀
+- **Go**: backend applications, wails desktop apps, scripts, web, cli...
+- **Python**: request, FastApi, aoigram, scripts, web
+- **Bash**: scripts
 
 ### Interests
   ✕ hardware,go,reverse-enginering,asm,cybersecure ✕
 
 ### Social
--  *GitHub*: [StarsMage](https://github.com/StarsMage)
--  *Codewars*: [StarsMage](https://www.codewars.com/users/StarsMage)
+-  *GitHub*: [StarsMage](https://github.com/StarsMage) ←
+-  *Codewars*: [StarsMage](https://www.codewars.com/users/StarsMage) ←
 
 ### stack
 <p align="center">
@@ -55,3 +55,5 @@
   <img src="https://github-readme-stats.vercel.app/api?username=StarsMage&show_icons=true&theme=dark" alt="StarsMage stat" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=StarsMage&theme=dark" alt="StarsMage Streak" />
 </p>
+
+(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
