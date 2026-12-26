@@ -7,7 +7,10 @@
   <img src="https://img.shields.io/badge/Status-Building-18181b?style=for-the-badge&logo=terminal&logoColor=ff007f" alt="Status Building" />
 </p>
 
-[![Codewars](https://www.codewars.com/users/StarsMage/badges/micro)](https://www.codewars.com/users/StarsMage/badges/micro)
+
+<p align="center">
+  <img src="https://www.codewars.com/users/StarsMage/badges/large" alt="CodeWars" />
+</p>
 
 ### ⌀Currently working with⌀
 - **Go**: backend applications, wails desktop apps, scripts, web, cli...
